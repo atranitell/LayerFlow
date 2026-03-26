@@ -32,6 +32,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `install.sh` for one-command setup
 - English and Chinese README
 
-[Unreleased]: https://github.com/atranitell/LayerFlow/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/atranitell/LayerFlow/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/atranitell/LayerFlow/releases/tag/v0.1.0
+[Unreleased]: https://github.com/layerflow-dev/layerflow/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/layerflow-dev/layerflow/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/layerflow-dev/layerflow/releases/tag/v0.1.0

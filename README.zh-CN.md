@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/atranitell/LayerFlow/releases"><img src="https://img.shields.io/github/v/release/layerflow-dev/layerflow?style=flat-square&color=blue" alt="Version" /></a>
-  <a href="https://github.com/atranitell/LayerFlow/blob/main/LICENSE"><img src="https://img.shields.io/github/license/layerflow-dev/layerflow?style=flat-square&color=green" alt="License" /></a>
-  <a href="https://github.com/atranitell/LayerFlow/stargazers"><img src="https://img.shields.io/github/stars/layerflow-dev/layerflow?style=flat-square&color=yellow" alt="Stars" /></a>
+  <a href="https://github.com/layerflow-dev/layerflow/releases"><img src="https://img.shields.io/github/v/release/layerflow-dev/layerflow?style=flat-square&color=blue" alt="Version" /></a>
+  <a href="https://github.com/layerflow-dev/layerflow/blob/main/LICENSE"><img src="https://img.shields.io/github/license/layerflow-dev/layerflow?style=flat-square&color=green" alt="License" /></a>
+  <a href="https://github.com/layerflow-dev/layerflow/stargazers"><img src="https://img.shields.io/github/stars/layerflow-dev/layerflow?style=flat-square&color=yellow" alt="Stars" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Cursor-Skills-blueviolet?style=flat-square" alt="Cursor" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Claude_Code-Commands-E87443?style=flat-square" alt="Claude Code" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Lang-Markdown%20%2B%20Bash-orange?style=flat-square" alt="Language" /></a>
@@ -60,7 +60,7 @@ LayerFlow 是一套**文档驱动的开发工作流**，同时支持 [Cursor](ht
 
 ```bash
 # 克隆并安装到你的项目
-git clone https://github.com/atranitell/LayerFlow.git
+git clone https://github.com/layerflow-dev/layerflow.git
 cd layerflow
 ./install.sh /path/to/your/project
 
@@ -343,9 +343,9 @@ layerflow/
 
 欢迎贡献！请参阅 [CONTRIBUTING.md](CONTRIBUTING.md) 了解指南。
 
-- 🐛 [报告 Bug](https://github.com/atranitell/LayerFlow/issues/new?template=bug_report.md)
-- 💡 [功能建议](https://github.com/atranitell/LayerFlow/issues/new?template=feature_request.md)
-- 📖 [改进文档](https://github.com/atranitell/LayerFlow/pulls)
+- 🐛 [报告 Bug](https://github.com/layerflow-dev/layerflow/issues/new?template=bug_report.md)
+- 💡 [功能建议](https://github.com/layerflow-dev/layerflow/issues/new?template=feature_request.md)
+- 📖 [改进文档](https://github.com/layerflow-dev/layerflow/pulls)
 
 ---
 

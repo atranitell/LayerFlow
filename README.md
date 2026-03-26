@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/atranitell/LayerFlow/releases"><img src="https://img.shields.io/github/v/release/layerflow-dev/layerflow?style=flat-square&color=blue" alt="Version" /></a>
-  <a href="https://github.com/atranitell/LayerFlow/blob/main/LICENSE"><img src="https://img.shields.io/github/license/layerflow-dev/layerflow?style=flat-square&color=green" alt="License" /></a>
-  <a href="https://github.com/atranitell/LayerFlow/stargazers"><img src="https://img.shields.io/github/stars/layerflow-dev/layerflow?style=flat-square&color=yellow" alt="Stars" /></a>
+  <a href="https://github.com/layerflow-dev/layerflow/releases"><img src="https://img.shields.io/github/v/release/layerflow-dev/layerflow?style=flat-square&color=blue" alt="Version" /></a>
+  <a href="https://github.com/layerflow-dev/layerflow/blob/main/LICENSE"><img src="https://img.shields.io/github/license/layerflow-dev/layerflow?style=flat-square&color=green" alt="License" /></a>
+  <a href="https://github.com/layerflow-dev/layerflow/stargazers"><img src="https://img.shields.io/github/stars/layerflow-dev/layerflow?style=flat-square&color=yellow" alt="Stars" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Cursor-Skills-blueviolet?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIi8+PC9zdmc+" alt="Cursor" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Claude_Code-Commands-E87443?style=flat-square" alt="Claude Code" /></a>
   <a href="#"><img src="https://img.shields.io/badge/Lang-Markdown%20%2B%20Bash-orange?style=flat-square" alt="Language" /></a>
@@ -60,7 +60,7 @@ Seven skills form a complete pipeline — from project initialization to code re
 
 ```bash
 # Clone and install to your project
-git clone https://github.com/atranitell/LayerFlow.git
+git clone https://github.com/layerflow-dev/layerflow.git
 cd layerflow
 ./install.sh /path/to/your/project
 
@@ -347,9 +347,9 @@ That's it. No Node.js, no Python, no extra API keys.
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
-- 🐛 [Report a bug](https://github.com/atranitell/LayerFlow/issues/new?template=bug_report.md)
-- 💡 [Request a feature](https://github.com/atranitell/LayerFlow/issues/new?template=feature_request.md)
-- 📖 [Improve documentation](https://github.com/atranitell/LayerFlow/pulls)
+- 🐛 [Report a bug](https://github.com/layerflow-dev/layerflow/issues/new?template=bug_report.md)
+- 💡 [Request a feature](https://github.com/layerflow-dev/layerflow/issues/new?template=feature_request.md)
+- 📖 [Improve documentation](https://github.com/layerflow-dev/layerflow/pulls)
 
 ---
 

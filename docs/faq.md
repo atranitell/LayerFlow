@@ -31,7 +31,7 @@ Yes, natively. Filenames, workflow, Q&A — everything works in Chinese. Use `FE
 ### How do I install LayerFlow?
 
 ```bash
-git clone https://github.com/atranitell/LayerFlow.git
+git clone https://github.com/layerflow-dev/layerflow.git
 ./install.sh /path/to/your/project
 ```
 
