@@ -25,13 +25,13 @@ Be respectful, constructive, and inclusive. We're building tools to help develop
 
 ### Reporting Bugs
 
-1. Check [existing issues](https://github.com/layerflow-dev/layerflow/issues) first
-2. Use the [bug report template](https://github.com/layerflow-dev/layerflow/issues/new?template=bug_report.md)
+1. Check [existing issues](https://github.com/atranitell/LayerFlow/issues) first
+2. Use the [bug report template](https://github.com/atranitell/LayerFlow/issues/new?template=bug_report.md)
 3. Include: which skill, what you expected, what happened, Cursor version
 
 ### Suggesting Features
 
-1. Open a [feature request](https://github.com/layerflow-dev/layerflow/issues/new?template=feature_request.md)
+1. Open a [feature request](https://github.com/atranitell/LayerFlow/issues/new?template=feature_request.md)
 2. Describe the workflow problem you're solving
 3. Explain why existing skills don't cover it
 
@@ -190,4 +190,4 @@ Follow [Conventional Commits](https://www.conventionalcommits.org/). See `rules/
 
 ## Questions?
 
-Open a [discussion](https://github.com/layerflow-dev/layerflow/discussions) or file an issue. We're happy to help!
+Open a [discussion](https://github.com/atranitell/LayerFlow/discussions) or file an issue. We're happy to help!

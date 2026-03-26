@@ -16,7 +16,7 @@ That's it — no Node.js, Python, or extra API keys needed.
 ### Option 1: Clone and Install
 
 ```bash
-git clone https://github.com/layerflow-dev/layerflow.git
+git clone https://github.com/atranitell/LayerFlow.git
 cd layerflow
 ./install.sh /path/to/your/project
 ```
