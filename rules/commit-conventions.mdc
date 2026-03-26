@@ -1,0 +1,84 @@
+---
+description: Git commit message conventions. Applied always when committing.
+globs:
+alwaysApply: true
+---
+
+# Commit Conventions
+
+## Format
+
+```
+<type>(<scope>): <subject>
+
+<body>
+
+<footer>
+```
+
+### Type (required)
+
+| Type | When to use |
+|------|-------------|
+| `feat` | New feature |
+| `fix` | Bug fix |
+| `docs` | Documentation only |
+| `style` | Formatting, no logic change |
+| `refactor` | Code change that neither fixes a bug nor adds a feature |
+| `perf` | Performance improvement |
+| `test` | Adding or updating tests |
+| `chore` | Build, CI, tooling, dependencies |
+
+### Scope (optional)
+
+A short identifier for the affected module or area: `auth`, `api`, `ui`, `db`, `ci`, etc.
+
+### Subject (required)
+
+- Imperative mood: "add feature" not "added feature" or "adding feature"
+- Lowercase first letter
+- No period at the end
+- Max 72 characters
+
+### Body (optional)
+
+- Explain **what** and **why**, not **how**
+- Wrap at 72 characters
+- Separate from subject with a blank line
+
+### Footer (optional)
+
+- Reference issues: `Closes #123`, `Fixes #456`
+- Breaking changes: `BREAKING CHANGE: description`
+
+## Examples
+
+```
+feat(auth): add OAuth2 login flow
+
+Implement Google and GitHub OAuth2 providers with token refresh.
+Session tokens are stored in HTTP-only cookies.
+
+Closes #42
+```
+
+```
+fix(api): handle empty response from payment gateway
+
+The gateway returns 200 with empty body on timeout.
+Previously this caused a JSON parse error.
+```
+
+```
+refactor: extract validation logic into shared module
+
+Move input validation from individual handlers into
+a shared validation middleware to reduce duplication.
+```
+
+## Rules
+
+- Each commit should be a single logical change.
+- Do not mix refactoring with feature changes in the same commit.
+- Do not commit generated files, build artifacts, or secrets.
+- Write commits that can be understood 6 months from now without additional context.

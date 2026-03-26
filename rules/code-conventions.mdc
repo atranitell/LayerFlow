@@ -1,0 +1,66 @@
+---
+description: Universal code conventions for any programming language. Applied to all source files.
+globs: "**/*.{ts,tsx,js,jsx,py,java,go,swift,rs,rb,kt,cpp,c,h,cs}"
+alwaysApply: false
+---
+
+# Code Conventions
+
+## Naming
+
+- Use descriptive, meaningful names. Prefer clarity over brevity.
+- Follow the language's idiomatic naming conventions:
+  - **JavaScript/TypeScript**: camelCase for variables/functions, PascalCase for classes/types/components
+  - **Python**: snake_case for variables/functions, PascalCase for classes
+  - **Go**: camelCase for unexported, PascalCase for exported
+  - **Java/Kotlin**: camelCase for variables/methods, PascalCase for classes
+  - **Swift**: camelCase for variables/functions, PascalCase for types
+  - **Rust**: snake_case for variables/functions, PascalCase for types
+  - **C/C++**: snake_case or camelCase (follow project convention)
+- Boolean variables/functions should read as questions: `isReady`, `hasPermission`, `canDelete`
+- Avoid abbreviations unless universally understood (`id`, `url`, `api`, `db` are OK)
+
+## Structure
+
+- One concept per file. If a file grows beyond 300 lines, consider splitting.
+- Group related functions/methods together.
+- Exports/public API at the top, internals below.
+- Keep function/method bodies under 40 lines. Extract complex logic into named helpers.
+- Maximum 3 levels of nesting. Use early returns to reduce nesting.
+
+## Error Handling
+
+- Handle errors explicitly. Do not silently swallow errors.
+- Use the language's idiomatic error handling pattern:
+  - **TypeScript/JavaScript**: try/catch for async, Result types for pure functions
+  - **Go**: return errors, check every error
+  - **Rust**: Result/Option types
+  - **Python**: specific exception types, not bare `except:`
+  - **Java**: specific exceptions, not generic `catch (Exception e)`
+- Log errors with enough context to debug (what happened, what was expected, relevant IDs).
+
+## Comments
+
+- Code should be self-documenting. Comments explain **why**, not **what**.
+- Do not comment obvious code.
+- Use TODO/FIXME/HACK with context: `// TODO(username): description — issue #123`
+- Public APIs must have documentation comments (JSDoc, docstring, GoDoc, etc.).
+
+## Dependencies
+
+- Prefer standard library over third-party when functionality is comparable.
+- Pin dependency versions in lock files.
+- Do not import unused dependencies.
+
+## Testing
+
+- Test files live next to source files or in a parallel test directory (follow project convention).
+- Test names should describe behavior: `test_user_can_login_with_valid_credentials`
+- One assertion concept per test. Multiple asserts are OK if they verify the same behavior.
+
+## Security
+
+- Never commit secrets, tokens, passwords, or API keys.
+- Validate and sanitize all external input.
+- Use parameterized queries for database operations.
+- Escape output for the appropriate context (HTML, SQL, shell).
